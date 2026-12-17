@@ -2,7 +2,7 @@
   <img
     src="https://drive.google.com/uc?export=view&id=1W1WanjYVQ6xqcaRcXCV4ZVTiE1lfk3X4"
     alt="Hand Posable 3D Model"
-    width="400"
+    width="1000"
   />
 </p>
 # Finded.AI
