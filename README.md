@@ -273,31 +273,38 @@ Start with `docs/RELEASE_STATUS.md`. Additional documents cover architecture, sc
 
 <h2 align="center">👥 Team & Contributors</h2>
 
-<p align="center">
-  <a href="https://github.com/abdalhmanalfoly">
-    <img src="https://github.com/abdalhmanalfoly.png" width="100" height="100" alt="Abdalrhman Foly" />
-    <br />
-    <b>Abdalrhman Foly</b>
-    <br />
-    <sub>Project Owner</sub>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/medoeljoker1176-gif">
-    <img src="https://github.com/medoeljoker1176-gif.png" width="100" height="100" alt="Medo El Joker" />
-    <br />
-    <b>Medo El Joker</b>
-    <br />
-    <sub>Collaborator</sub>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Mo7amedAbdelarhman99">
-    <img src="https://github.com/Mo7amedAbdelarhman99.png" width="100" height="100" alt="Mohamed Abdelrahman" />
-    <br />
-    <b>Mohamed Abdelrahman</b>
-    <br />
-    <sub>Collaborator</sub>
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Mo7amedAbdelarhman99">
+        <img src="https://github.com/Mo7amedAbdelarhman99.png" width="100" height="100" alt="Mohamed Abdelrahman" />
+        <br />
+        <b>Mohamed Abdelrahman</b>
+        <br />
+        <sub>Project Owner</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/medoeljoker1176-gif">
+        <img src="https://github.com/medoeljoker1176-gif.png" width="100" height="100" alt="Ahmed Ayman" />
+        <br />
+        <b>Ahmed Ayman</b>
+        <br />
+        <sub>Collaborator</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/esmail-fcai">
+        <img src="https://github.com/esmail-fcai.png" width="100" height="100" alt="Esmail Sabry Elbeltagy" />
+        <br />
+        <b>Esmail Sabry Elbeltagy</b>
+        <br />
+        <sub>Collaborator</sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 
 ## Repository
