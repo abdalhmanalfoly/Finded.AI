@@ -270,6 +270,36 @@ Full checklist: `docs/DEPLOYMENT_GUIDE.md` and `docs/PRODUCTION_CHECKLIST.md`.
 
 Start with `docs/RELEASE_STATUS.md`. Additional documents cover architecture, schema, features, user flows, UI design, security, setup, installation, deployment, environment variables, testing, QA, audit, and roadmap. See `docs/` and `IMPLEMENTATION_CHANGELOG.md`.
 
+
+<h2 align="center">👥 Team & Contributors</h2>
+
+<p align="center">
+  <a href="https://github.com/abdalhmanalfoly">
+    <img src="https://github.com/abdalhmanalfoly.png" width="100" height="100" alt="Abdalrhman Foly" />
+    <br />
+    <b>Abdalrhman Foly</b>
+    <br />
+    <sub>Project Owner</sub>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/medoeljoker1176-gif">
+    <img src="https://github.com/medoeljoker1176-gif.png" width="100" height="100" alt="Medo El Joker" />
+    <br />
+    <b>Medo El Joker</b>
+    <br />
+    <sub>Collaborator</sub>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Mo7amedAbdelarhman99">
+    <img src="https://github.com/Mo7amedAbdelarhman99.png" width="100" height="100" alt="Mohamed Abdelrahman" />
+    <br />
+    <b>Mohamed Abdelrahman</b>
+    <br />
+    <sub>Collaborator</sub>
+  </a>
+</p>
+
+
 ## Repository
 
 https://github.com/abdalhmanalfoly/Finded.AI
