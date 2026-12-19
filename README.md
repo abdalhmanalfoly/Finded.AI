@@ -5,7 +5,6 @@
     width="1000"
   />
 </p>
-# Finded.AI
 
 **Lost something? Let AI find it.**
 
@@ -281,7 +280,16 @@ Start with `docs/RELEASE_STATUS.md`. Additional documents cover architecture, sc
         <br />
         <b>Mohamed Abdelrahman</b>
         <br />
-        <sub>Project Owner</sub>
+        <sub>Project Owner , backend dev</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/abdalhmanalfoly">
+        <img src="https://github.com/abdalhmanalfoly.png" width="100" height="100" alt="abdalrhman foly" />
+        <br />
+        <b>Abdalrhman Foly</b>
+        <br />
+        <sub>LLM integration (Ai-powered findit)</sub>
       </a>
     </td>
     <td align="center">
@@ -290,7 +298,7 @@ Start with `docs/RELEASE_STATUS.md`. Additional documents cover architecture, sc
         <br />
         <b>Ahmed Ayman</b>
         <br />
-        <sub>Collaborator</sub>
+        <sub>frontend dev</sub>
       </a>
     </td>
     <td align="center">
@@ -299,7 +307,7 @@ Start with `docs/RELEASE_STATUS.md`. Additional documents cover architecture, sc
         <br />
         <b>Esmail Sabry Elbeltagy</b>
         <br />
-        <sub>Collaborator</sub>
+        <sub>frontend dev</sub>
       </a>
     </td>
   </tr>
